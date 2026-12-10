@@ -37,16 +37,9 @@
 
 <p align="center"><img src="assets/divider.svg" width="100%" /></p>
 
-## GitHub stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Fahim-Tokder25&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fahim-Tokder25&layout=compact&theme=tokyonight&hide_border=true" height="170" />
-</p>
+## GitHub streak
 
 <p align="center"><img src="https://streak-stats.demolab.com?user=Fahim-Tokder25&theme=tokyonight&hide_border=true" /></p>
-
-<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Fahim-Tokder25&theme=tokyo-night&hide_border=true&area=true" width="100%" /></p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" /></p>
 
