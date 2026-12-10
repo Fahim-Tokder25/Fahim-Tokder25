@@ -1,52 +1,41 @@
-<p align="center"><img src="assets/hero.svg" alt="Animated banner" width="100%" /></p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="MD. Mojahidul Islam Fahim - Where code meets story" /></p>
 
-<div align="center">
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=Fahim-Tokder25&label=PROFILE%20VIEWS&color=f5b942&style=for-the-badge" />
+<a href="https://sites.google.com/diu.edu.bd/fahimportfolio"><img src="https://img.shields.io/badge/Portfolio-Live-2dd4bf?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://www.fiverr.com/sellers/fahimm_tokder25"><img src="https://img.shields.io/badge/Hire%20me-Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" /></a>
+</p>
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:f5b942,100:2dd4bf&height=230&section=header&text=MD.%20Mojahidul%20Islam%20Fahim&fontSize=40&fontColor=0a0e13&animation=fadeIn&fontAlignY=38&desc=Where%20Code%20Meets%20Story&descAlignY=58&descSize=20)
-
-![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2DD4BF&center=true&vCenter=true&width=700&lines=Web+Developer;AI+Video+Creator;Video+Editor;Logo+Designer;Problem+Solver)
-
-![views](https://komarev.com/ghpvc/?username=Fahim-Tokder25&label=Profile%20views&color=f5b942&style=for-the-badge)
-
-**CSE student at Daffodil International University**
-
-I build websites, make AI videos, edit content, design logos and tell Bangla stories on my YouTube channel, Amar_Golpoo.
-
-</div>
+<p align="center"><img src="assets/divider.svg" width="100%" /></p>
 
 ## About me
 
-```js
-const fahim = { role: "Web Developer + AI Video Creator", studying: "CSE @ DIU", freelancing: "Fiverr since 2023", motto: "Where code meets story" };
-```
-
-## What I am up to
+<p align="center"><img src="assets/terminal.svg" width="100%" alt="Terminal: whoami, skills, creative work, motto" /></p>
 
 - Building animated websites and growing my portfolio
-- Creating AI videos and Bangla stories for Amar_Golpoo
+- Creating AI videos and Bangla stories for my YouTube channel Amar_Golpoo
 - Practicing problem solving on Codeforces and HackerRank
 - Open to freelance work, collaborations and IT or content roles
 
-## Tech and tools
+<p align="center"><img src="assets/divider.svg" width="100%" /></p>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=c,java,html,css,js,git,vscode,github&theme=dark" />
-</p>
+## My skill universe
 
-<p align="center">
-<img src="https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white" />
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
-<img src="https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Claude-d97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-<img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
-<img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
-</p>
+<p align="center"><img src="assets/skills.svg" width="100%" alt="Skills orbiting: code, tools and creative" /></p>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=c,java,html,css,js,git,vscode,github&theme=dark" /></p>
+
+<p align="center"><img src="assets/divider.svg" width="100%" /></p>
 
 ## Featured projects
 
-- **Animated ASCII Portrait**: turns uploaded images into colorful ASCII art with ripple effects and mouse-pointer zoom. https://github.com/Fahim-Tokder25/animated-ascii-portrait
-- **Bank Management System**: a Java bank system with OOP and TCP sockets, plus an HTML and CSS web dashboard. https://github.com/Fahim-Tokder25/bank-management-system-java
-- **Personal Portfolio**: my animated portfolio website. https://sites.google.com/diu.edu.bd/fahimportfolio
+| Project | What it does |
+|---|---|
+| [Animated ASCII Portrait](https://github.com/Fahim-Tokder25/animated-ascii-portrait) | Turns uploaded images into colorful ASCII art with ripple effects and mouse-pointer zoom |
+| [Bank Management System](https://github.com/Fahim-Tokder25/bank-management-system-java) | Java bank system with OOP and TCP sockets, plus an HTML and CSS web dashboard |
+| [Personal Portfolio](https://sites.google.com/diu.edu.bd/fahimportfolio) | My animated portfolio website |
+
+<p align="center"><img src="assets/divider.svg" width="100%" /></p>
 
 ## GitHub stats
 
@@ -55,13 +44,11 @@ const fahim = { role: "Web Developer + AI Video Creator", studying: "CSE @ DIU",
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fahim-Tokder25&layout=compact&theme=tokyonight&hide_border=true" height="170" />
 </p>
 
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=Fahim-Tokder25&theme=tokyonight&hide_border=true" />
-</p>
+<p align="center"><img src="https://streak-stats.demolab.com?user=Fahim-Tokder25&theme=tokyonight&hide_border=true" /></p>
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Fahim-Tokder25&theme=tokyo-night&hide_border=true&area=true" />
-</p>
+<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Fahim-Tokder25&theme=tokyo-night&hide_border=true&area=true" width="100%" /></p>
+
+<p align="center"><img src="assets/divider.svg" width="100%" /></p>
 
 ## Find me
 
@@ -75,10 +62,4 @@ const fahim = { role: "Web Developer + AI Video Creator", studying: "CSE @ DIU",
 <a href="mailto:251-15-583@diu.edu.bd"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-<div align="center">
-
-Open to AI content creation, video editing, web development and IT roles.
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:2dd4bf,100:f5b942&height=110&section=footer)
-
-</div>
+<p align="center"><img src="assets/footer.svg" width="100%" alt="Thanks for visiting" /></p>
