@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/hero.svg" alt="Animated banner" width="100%" /></p>
+
 <div align="center">
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:f5b942,100:2dd4bf&height=230&section=header&text=MD.%20Mojahidul%20Islam%20Fahim&fontSize=40&fontColor=0a0e13&animation=fadeIn&fontAlignY=38&desc=Where%20Code%20Meets%20Story&descAlignY=58&descSize=20)
